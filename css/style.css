@@ -1,0 +1,103 @@
+:root,
+[data-bs-theme="dark"] {
+    --bs-body-bg: #0B0F19;
+    --bs-body-color: #F1F5F9;
+    --bs-secondary-color: #9AA7BD;
+    --bs-border-color: #29334A;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-border-radius: 12px;
+    --bs-primary: #7C5CFC;
+    --bs-primary-rgb: 124, 92, 252;
+}
+
+html { scroll-behavior: smooth; }
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+}
+
+/* Біла шапка */
+.navbar.bg-dark {
+    background-color: #FFFFFF !important;
+    border-bottom: 1px solid #D9DEE8;
+    --bs-navbar-color: #151B2B;
+    --bs-navbar-hover-color: #7C5CFC;
+    --bs-navbar-active-color: #7C5CFC;
+    --bs-navbar-brand-color: #7C5CFC;
+    --bs-navbar-brand-hover-color: #6845E8;
+    --bs-navbar-toggler-border-color: #D9DEE8;
+}
+
+.navbar-toggler-icon { filter: invert(1); }
+.navbar-nav .nav-link.active { font-weight: 600; }
+
+/* Поверхні */
+.bg-light,
+footer.bg-dark { background-color: #151B2B !important; }
+
+.card {
+    --bs-card-bg: #151B2B;
+    --bs-card-border-color: #29334A;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+    background-color: #202A40;
+    transform: translateY(-4px);
+}
+
+.card-img-top { aspect-ratio: 3 / 2; object-fit: cover; object-position: center 20%; }
+
+.form-control,
+.form-select {
+    background-color: #151B2B;
+    border-color: #29334A;
+    color: #F1F5F9;
+}
+
+.table {
+    --bs-table-color: #F1F5F9;
+    --bs-table-bg: #151B2B;
+    --bs-table-striped-bg: #202A40;
+    --bs-table-striped-color: #F1F5F9;
+    --bs-table-border-color: #29334A;
+}
+
+.list-group {
+    --bs-list-group-bg: #151B2B;
+    --bs-list-group-border-color: #29334A;
+    --bs-list-group-color: #F1F5F9;
+}
+
+/* Кнопки й акценти */
+.btn-primary {
+    --bs-btn-bg: #7C5CFC;
+    --bs-btn-border-color: #7C5CFC;
+    --bs-btn-hover-bg: #6845E8;
+    --bs-btn-hover-border-color: #6845E8;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #7C5CFC;
+    --bs-btn-border-color: #7C5CFC;
+    --bs-btn-hover-bg: #7C5CFC;
+    --bs-btn-hover-border-color: #7C5CFC;
+}
+
+.text-primary { color: #7C5CFC !important; }
+
+.old-price { text-decoration: line-through; color: #9AA7BD; }
+
+/* Анімація появи банера */
+@keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-eyebrow { animation: fade-up 0.6s ease-out both; }
+.page-title   { animation: fade-up 0.6s ease-out 0.15s both; }
+
+@media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
